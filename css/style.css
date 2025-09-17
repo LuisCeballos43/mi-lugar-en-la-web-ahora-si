@@ -1,0 +1,111 @@
+/* Body en general */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color:plum;
+}
+
+
+/* Header */
+#titulo-header {
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+#titulo-header a {
+    font-size: 20px;
+}
+
+
+/* Bienvenida */
+#bienvenida h1 {
+  color: #0d6efd;
+  font-size: 50px;
+}
+
+#bienvenida p {
+  font-style:inherit;
+  font-size: 35px;
+}
+
+
+/* Sobre mi */
+#sobre-mi h2 {
+    font-size: 40px;
+}
+
+#sobre-mi p {
+    font-size: 25px;
+}
+
+#sobre-mi a {
+    font-size: 30px;
+}
+
+
+/* Habilidades */
+#habilidades i {
+  color: #0d6efd;
+  margin-bottom: 10px;
+}
+
+#habilidades p {
+    font-size: 20px;
+}
+
+/* Proyectos */
+#proyectos figure {
+    background-color: floralwhite;
+}
+
+#proyectos figcaption {
+    font-size: 23px;
+}
+
+#proyectos h5 {
+    font-size: 28px;
+} 
+
+
+/* Contacto */
+#contacto p {
+    font-size: 23px;
+    margin-bottom: 3px;
+}
+
+/* Footer */
+footer {
+  font-size: 18px;
+}
+
+
+/* Hobbies */
+#parrafos p {
+    font-size: 20px ;
+}
+
+#parrafos figure {
+    background-color: floralwhite;
+}
+
+#btn-footer a {
+    font-size: 20px;
+}
+
+
+/* Cards */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+    animation-delay: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+@keyframes fadeIn {
+    to {
+    opacity: 1;
+    }
+}
